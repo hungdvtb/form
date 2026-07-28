@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Dữ liệu nguồn (file Excel gốc — KHÔNG đẩy lên)
+*.xlsx
+*.xls
+
+# Node
+web/node_modules/
+web/dist/
+*.log
+
+# Vercel
+.vercel/
